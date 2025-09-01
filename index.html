@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pomodoro Technique</title>
+    <link rel="stylesheet" href="styles.css">
+
+ 
+</head>
+<body>
+    <div class="container">
+        <h1 class="title">Pomodoro Technique</h1>
+        <p class="timer" id="timer">25:00</p>
+        <div class="button-wrapper">
+            <button id="start">Start</button>
+            <button id="stop">Stop</button>
+            <button id="break">Take a Break</button>
+            <button id="restart">Restart</button>
+
+            <label for="work-time">Work Time (minutes):</label>
+            <input type="number" id="work-time" value="25">
+            <label for="break-time">Break Time (minutes):</label>
+            <input type="number" id="break-time" value="5">
+        </div>
+
+        <!-- قسم تسجيل المهام -->
+        <div class="tasks-section">
+            <h2>Task List</h2>
+            <input type="text" id="task-input" placeholder="Add a new task...">
+            <button id="add-task">Add Task</button>
+            <ul id="task-list"></ul>
+        </div>
+    </div>
+
+    <!-- ملف الصوت -->
+    <audio id="alarm-sound" src="sounds/alarm.mp3"></audio>
+
+    <script src="script.js"></script>
+</body>
+</html>
